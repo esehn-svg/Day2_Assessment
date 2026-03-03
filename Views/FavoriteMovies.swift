@@ -23,12 +23,27 @@ struct FavoriteMovies: View {
                     
                     // Right
                     Text("Average")
+                    Text("\(Image(systemName: "star.fill"))")
                     Text("3.5/5:")
-                        .padding(40)
+                        .padding(20)
+                    Text("\(Image(systemName: "cheveron.right"))")
                     
                 }
+                .border(.black)
                 
             }
+                .navigationTitle("Favorite Movies")
+                .toolbar {
+                    
+                    ToolbarItem(placement: .topBarTrailing) {
+                        
+                        Button("+") {
+                        }
+                    }
+                }
+            
+            
+            
             
             
         }
